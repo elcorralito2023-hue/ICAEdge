@@ -18,28 +18,7 @@
       "4 dorms",
       "Jardín / Parcela"
     ],
-    "updated_at": "2026-12-08T05:29:07.345405Z"
-  },
-  {
-    "id": "fc_191486333",
-    "title": "Hogares Móstoles vende está fantástica vivienda de 3 dormitorios, luminosa y con una distribución muy cómod...",
-    "portal": "Fotocasa",
-    "price": 210000,
-    "price_per_m2": 955,
-    "size_m2": 220,
-    "bedrooms": 4,
-    "bathrooms": 2,
-    "floor": "Chalet / Unifamiliar",
-    "location": "Avenida de la Constitucion, Centro, Móstoles",
-    "lat": 40.45,
-    "lng": -3.87,
-    "image": "https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=800&q=80",
-    "url": "https://www.fotocasa.es/es/comprar/vivienda/mostoles/ascensor-amueblado/191486333/d",
-    "features": [
-      "4 dorms",
-      "Jardín / Parcela"
-    ],
-    "updated_at": "2026-12-08T05:29:07.345444Z"
+    "updated_at": "2026-12-08T17:21:09.091122Z"
   },
   {
     "id": "fc_190995896",
@@ -60,28 +39,7 @@
       "4 dorms",
       "Jardín / Parcela"
     ],
-    "updated_at": "2026-12-08T05:29:06.715570Z"
-  },
-  {
-    "id": "fc_190992035",
-    "title": "**¡ATENCIÓN INVERSORES! PISO ALQUILADO CON RENTABILIDAD ASEGURADA EN ALCORCÓN (CALLE POLVORANCA)**\nno tenem...",
-    "portal": "Fotocasa",
-    "price": 218500,
-    "price_per_m2": 993,
-    "size_m2": 220,
-    "bedrooms": 4,
-    "bathrooms": 2,
-    "floor": "Chalet / Unifamiliar",
-    "location": "Calle POLVORANCA, Zona Centro Joven, Alcorcón",
-    "lat": 40.45,
-    "lng": -3.87,
-    "image": "https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=800&q=80",
-    "url": "https://www.fotocasa.es/es/comprar/vivienda/alcorcon/calefaccion-ascensor/190992035/d",
-    "features": [
-      "4 dorms",
-      "Jardín / Parcela"
-    ],
-    "updated_at": "2026-12-08T05:29:06.715903Z"
+    "updated_at": "2026-12-08T17:21:07.628578Z"
   },
   {
     "id": "fc_189564146",
@@ -102,7 +60,7 @@
       "4 dorms",
       "Jardín / Parcela"
     ],
-    "updated_at": "2026-12-08T05:29:06.715747Z"
+    "updated_at": "2026-12-08T17:21:07.628296Z"
   },
   {
     "id": "fc_191504697",
@@ -123,7 +81,7 @@
       "4 dorms",
       "Jardín / Parcela"
     ],
-    "updated_at": "2026-12-08T05:29:07.345287Z"
+    "updated_at": "2026-12-08T17:21:09.091055Z"
   },
   {
     "id": "fc_190759258",
@@ -144,7 +102,7 @@
       "4 dorms",
       "Jardín / Parcela"
     ],
-    "updated_at": "2026-12-08T05:29:06.716185Z"
+    "updated_at": "2026-12-08T17:21:07.628563Z"
   },
   {
     "id": "fc_191368283",
@@ -165,7 +123,7 @@
       "4 dorms",
       "Jardín / Parcela"
     ],
-    "updated_at": "2026-12-08T05:29:04.648786Z"
+    "updated_at": "2026-12-08T17:21:04.979289Z"
   },
   {
     "id": "fc_190416257",
@@ -186,7 +144,7 @@
       "4 dorms",
       "Jardín / Parcela"
     ],
-    "updated_at": "2026-12-08T05:29:07.345669Z"
+    "updated_at": "2026-12-08T17:21:09.091255Z"
   },
   {
     "id": "fc_191171899",
@@ -207,7 +165,28 @@
       "4 dorms",
       "Jardín / Parcela"
     ],
-    "updated_at": "2026-12-08T05:29:06.715681Z"
+    "updated_at": "2026-12-08T17:21:07.628356Z"
+  },
+  {
+    "id": "fc_190921052",
+    "title": "GRUPO INMOBILIARIO TIZONA ofrece en exclusiva esta vivienda, en una de las zonas con más servicios y más co...",
+    "portal": "Fotocasa",
+    "price": 239900,
+    "price_per_m2": 1090,
+    "size_m2": 220,
+    "bedrooms": 4,
+    "bathrooms": 2,
+    "floor": "Chalet / Unifamiliar",
+    "location": "Villafontana - Estoril I, Móstoles",
+    "lat": 40.45,
+    "lng": -3.87,
+    "image": "https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=800&q=80",
+    "url": "https://www.fotocasa.es/es/comprar/vivienda/mostoles/aire-acondicionado-calefaccion-terraza-ascensor/190921052/d",
+    "features": [
+      "4 dorms",
+      "Jardín / Parcela"
+    ],
+    "updated_at": "2026-12-08T17:21:09.091210Z"
   },
   {
     "id": "fc_190920978",
@@ -228,7 +207,7 @@
       "4 dorms",
       "Jardín / Parcela"
     ],
-    "updated_at": "2026-12-08T05:29:06.716212Z"
+    "updated_at": "2026-12-08T17:21:07.628592Z"
   },
   {
     "id": "fc_188387753",
@@ -249,7 +228,7 @@
       "4 dorms",
       "Jardín / Parcela"
     ],
-    "updated_at": "2026-12-08T05:29:06.716240Z"
+    "updated_at": "2026-12-08T17:21:07.628606Z"
   },
   {
     "id": "fc_189261023",
@@ -270,7 +249,28 @@
       "4 dorms",
       "Jardín / Parcela"
     ],
-    "updated_at": "2026-12-08T05:29:06.716290Z"
+    "updated_at": "2026-12-08T17:21:07.628633Z"
+  },
+  {
+    "id": "fc_189115349",
+    "title": "¿Alguna vez has sentido esa sensación de alivio al girar la llave? Cruzar este umbral no es entrar a un pis...",
+    "portal": "Fotocasa",
+    "price": 249900,
+    "price_per_m2": 1136,
+    "size_m2": 220,
+    "bedrooms": 4,
+    "bathrooms": 2,
+    "floor": "Chalet / Unifamiliar",
+    "location": "Avenida Avenida Dos de Mayo, Centro, Móstoles",
+    "lat": 40.45,
+    "lng": -3.87,
+    "image": "https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=800&q=80",
+    "url": "https://www.fotocasa.es/es/comprar/vivienda/mostoles/aire-acondicionado-calefaccion-terraza-ascensor/189115349/d",
+    "features": [
+      "4 dorms",
+      "Jardín / Parcela"
+    ],
+    "updated_at": "2026-12-08T17:21:09.091271Z"
   },
   {
     "id": "fc_191435691",
@@ -291,28 +291,7 @@
       "4 dorms",
       "Jardín / Parcela"
     ],
-    "updated_at": "2026-12-08T05:29:08.850553Z"
-  },
-  {
-    "id": "fc_191329182",
-    "title": "Urbalor Inmobiliaria gestiona en exclusiva:\r\n \r\nPiso de tres dormitorios, uno de ellos doble, dos individua...",
-    "portal": "Fotocasa",
-    "price": 258000,
-    "price_per_m2": 1173,
-    "size_m2": 220,
-    "bedrooms": 4,
-    "bathrooms": 2,
-    "floor": "Chalet / Unifamiliar",
-    "location": "Calle Badajoz, Centro, Móstoles",
-    "lat": 40.45,
-    "lng": -3.87,
-    "image": "https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=800&q=80",
-    "url": "https://www.fotocasa.es/es/comprar/vivienda/mostoles/aire-acondicionado-calefaccion-terraza-ascensor-amueblado/191329182/d",
-    "features": [
-      "4 dorms",
-      "Jardín / Parcela"
-    ],
-    "updated_at": "2026-12-08T05:29:07.345235Z"
+    "updated_at": "2026-12-08T17:21:10.752006Z"
   },
   {
     "id": "fc_189695730",
@@ -333,7 +312,7 @@
       "4 dorms",
       "Jardín / Parcela"
     ],
-    "updated_at": "2026-12-08T05:29:06.715944Z"
+    "updated_at": "2026-12-08T17:21:07.628462Z"
   },
   {
     "id": "fc_189658997",
@@ -354,7 +333,7 @@
       "4 dorms",
       "Jardín / Parcela"
     ],
-    "updated_at": "2026-12-08T05:29:07.345470Z"
+    "updated_at": "2026-12-08T17:21:09.091153Z"
   },
   {
     "id": "fc_189849794",
@@ -375,28 +354,7 @@
       "4 dorms",
       "Jardín / Parcela"
     ],
-    "updated_at": "2026-12-08T05:29:07.345256Z"
-  },
-  {
-    "id": "fc_191235339",
-    "title": "Presentamos esta excelente vivienda situada en el corazón de Alcorcón en Calle Los Cantos, Parque Mayor, co...",
-    "portal": "Fotocasa",
-    "price": 289000,
-    "price_per_m2": 1314,
-    "size_m2": 220,
-    "bedrooms": 4,
-    "bathrooms": 2,
-    "floor": "Chalet / Unifamiliar",
-    "location": "Calle Calle Cantos, Casco Antiguo, Alcorcón",
-    "lat": 40.45,
-    "lng": -3.87,
-    "image": "https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=800&q=80",
-    "url": "https://www.fotocasa.es/es/comprar/vivienda/alcorcon/aire-acondicionado-calefaccion-terraza-ascensor/191235339/d",
-    "features": [
-      "4 dorms",
-      "Jardín / Parcela"
-    ],
-    "updated_at": "2026-12-08T05:29:06.715632Z"
+    "updated_at": "2026-12-08T17:21:09.091034Z"
   },
   {
     "id": "fc_190050376",
@@ -417,7 +375,7 @@
       "4 dorms",
       "Jardín / Parcela"
     ],
-    "updated_at": "2026-12-08T05:29:06.715716Z"
+    "updated_at": "2026-12-08T17:21:07.628256Z"
   },
   {
     "id": "fc_191104729",
@@ -438,7 +396,7 @@
       "4 dorms",
       "Jardín / Parcela"
     ],
-    "updated_at": "2026-12-08T05:29:07.345213Z"
+    "updated_at": "2026-12-08T17:21:09.091018Z"
   },
   {
     "id": "fc_190889065",
@@ -459,7 +417,7 @@
       "4 dorms",
       "Jardín / Parcela"
     ],
-    "updated_at": "2026-12-08T05:29:06.130055Z"
+    "updated_at": "2026-12-08T17:21:06.984918Z"
   },
   {
     "id": "fc_191318638",
@@ -480,7 +438,28 @@
       "4 dorms",
       "Jardín / Parcela"
     ],
-    "updated_at": "2026-12-08T05:29:07.345569Z"
+    "updated_at": "2026-12-08T17:21:09.091196Z"
+  },
+  {
+    "id": "fc_190400091",
+    "title": "Hogares Pozuelo presenta una excelente oportunidad para quienes buscan diseñar una vivienda completamente a...",
+    "portal": "Fotocasa",
+    "price": 319000,
+    "price_per_m2": 1450,
+    "size_m2": 220,
+    "bedrooms": 4,
+    "bathrooms": 2,
+    "floor": "Chalet / Unifamiliar",
+    "location": "Calle de Cirilo Palomo, Pueblo, Pozuelo de Alarcón",
+    "lat": 40.45,
+    "lng": -3.87,
+    "image": "https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=800&q=80",
+    "url": "https://www.fotocasa.es/es/comprar/vivienda/pozuelo-de-alarcon/aire-acondicionado-calefaccion-no-amueblado/190400091/d",
+    "features": [
+      "4 dorms",
+      "Jardín / Parcela"
+    ],
+    "updated_at": "2026-12-08T17:21:06.984977Z"
   },
   {
     "id": "fc_191350074",
@@ -502,7 +481,28 @@
       "4 dorms",
       "Jardín / Parcela"
     ],
-    "updated_at": "2026-12-08T05:29:06.715818Z"
+    "updated_at": "2026-12-08T17:21:07.628414Z"
+  },
+  {
+    "id": "fc_190404684",
+    "title": "AREA UNO ENSANCHE SUR (910 29 84 04) VENDE piso ACTUALMENTE ALQUILADO, PAGANDO UNA RENTA MENSUAL DE 829€. F...",
+    "portal": "Fotocasa",
+    "price": 319000,
+    "price_per_m2": 1450,
+    "size_m2": 220,
+    "bedrooms": 4,
+    "bathrooms": 2,
+    "floor": "Chalet / Unifamiliar",
+    "location": "Bellavistas - Hipercor, Alcorcón",
+    "lat": 40.45,
+    "lng": -3.87,
+    "image": "https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=800&q=80",
+    "url": "https://www.fotocasa.es/es/comprar/vivienda/alcorcon/aire-acondicionado-calefaccion-ascensor-no-amueblado/190404684/d",
+    "features": [
+      "4 dorms",
+      "Jardín / Parcela"
+    ],
+    "updated_at": "2026-12-08T17:21:07.628654Z"
   },
   {
     "id": "fc_189736333",
@@ -523,7 +523,7 @@
       "4 dorms",
       "Jardín / Parcela"
     ],
-    "updated_at": "2026-12-08T05:29:06.130020Z"
+    "updated_at": "2026-12-08T17:21:06.984899Z"
   },
   {
     "id": "fc_190696850",
@@ -544,7 +544,7 @@
       "4 dorms",
       "Jardín / Parcela"
     ],
-    "updated_at": "2026-12-08T05:29:07.345355Z"
+    "updated_at": "2026-12-08T17:21:09.091094Z"
   },
   {
     "id": "fc_191116831",
@@ -565,29 +565,7 @@
       "4 dorms",
       "Jardín / Parcela"
     ],
-    "updated_at": "2026-12-08T05:29:06.716120Z"
-  },
-  {
-    "id": "fc_191030932",
-    "title": "! HOGARES VENDE EN EXCLUSIVA!\nSe quedan todos los muebles y electrodomésticos de la vivienda salvo la telev...",
-    "portal": "Fotocasa",
-    "price": 354900,
-    "price_per_m2": 1613,
-    "size_m2": 220,
-    "bedrooms": 4,
-    "bathrooms": 2,
-    "floor": "Chalet / Unifamiliar",
-    "location": "Calle Cisneros, Zona Renfe, Alcorcón",
-    "lat": 40.45,
-    "lng": -3.87,
-    "image": "https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=800&q=80",
-    "url": "https://www.fotocasa.es/es/comprar/vivienda/alcorcon/aire-acondicionado-calefaccion-terraza-zona-comunitaria-ascensor-piscina-amueblado-internet-piscina/191030932/d",
-    "features": [
-      "Piscina",
-      "4 dorms",
-      "Jardín / Parcela"
-    ],
-    "updated_at": "2026-12-08T05:29:06.716011Z"
+    "updated_at": "2026-12-08T17:21:07.628535Z"
   },
   {
     "id": "fc_189692137",
@@ -608,7 +586,7 @@
       "4 dorms",
       "Jardín / Parcela"
     ],
-    "updated_at": "2026-12-08T05:29:06.716138Z"
+    "updated_at": "2026-12-08T17:21:07.628545Z"
   },
   {
     "id": "fc_190638332",
@@ -629,7 +607,7 @@
       "4 dorms",
       "Jardín / Parcela"
     ],
-    "updated_at": "2026-12-08T05:29:06.715985Z"
+    "updated_at": "2026-12-08T17:21:07.628492Z"
   },
   {
     "id": "fc_190982988",
@@ -651,7 +629,29 @@
       "4 dorms",
       "Jardín / Parcela"
     ],
-    "updated_at": "2026-12-08T05:29:06.716101Z"
+    "updated_at": "2026-12-08T17:21:07.628379Z"
+  },
+  {
+    "id": "fc_191179433",
+    "title": "Inmobiliaria HOGARES Alcorcón ofrece en exclusiva esta magnífica vivienda, ideal para quienes buscan comodi...",
+    "portal": "Fotocasa",
+    "price": 379900,
+    "price_per_m2": 1727,
+    "size_m2": 220,
+    "bedrooms": 4,
+    "bathrooms": 2,
+    "floor": "Chalet / Unifamiliar",
+    "location": "Calle Carballino, 21, Parque Lisboa - La Paz, Alcorcón",
+    "lat": 40.45,
+    "lng": -3.87,
+    "image": "https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=800&q=80",
+    "url": "https://www.fotocasa.es/es/comprar/vivienda/alcorcon/aire-acondicionado-calefaccion-zona-comunitaria-ascensor-amueblado-piscina/191179433/d",
+    "features": [
+      "Piscina",
+      "4 dorms",
+      "Jardín / Parcela"
+    ],
+    "updated_at": "2026-12-08T17:21:07.628476Z"
   },
   {
     "id": "fc_190941816",
@@ -672,7 +672,7 @@
       "4 dorms",
       "Jardín / Parcela"
     ],
-    "updated_at": "2026-12-08T05:29:05.391079Z"
+    "updated_at": "2026-12-08T17:21:05.854203Z"
   },
   {
     "id": "fc_191003410",
@@ -693,7 +693,7 @@
       "4 dorms",
       "Jardín / Parcela"
     ],
-    "updated_at": "2026-12-08T05:29:06.129964Z"
+    "updated_at": "2026-12-08T17:21:06.984857Z"
   },
   {
     "id": "fc_190284979",
@@ -715,7 +715,7 @@
       "4 dorms",
       "Jardín / Parcela"
     ],
-    "updated_at": "2026-12-08T05:29:05.391058Z"
+    "updated_at": "2026-12-08T17:21:05.854191Z"
   },
   {
     "id": "fc_188514678",
@@ -736,7 +736,7 @@
       "4 dorms",
       "Jardín / Parcela"
     ],
-    "updated_at": "2026-12-08T05:29:07.345132Z"
+    "updated_at": "2026-12-08T17:21:09.090970Z"
   },
   {
     "id": "fc_191303014",
@@ -758,7 +758,7 @@
       "4 dorms",
       "Jardín / Parcela"
     ],
-    "updated_at": "2026-12-08T05:29:08.850621Z"
+    "updated_at": "2026-12-08T17:21:10.752054Z"
   },
   {
     "id": "fc_190872288",
@@ -780,6 +780,6 @@
       "4 dorms",
       "Jardín / Parcela"
     ],
-    "updated_at": "2026-12-08T05:29:05.391013Z"
+    "updated_at": "2026-12-08T17:21:05.854155Z"
   }
 ]
