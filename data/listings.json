@@ -18,7 +18,7 @@
       "4 dorms",
       "Jardín / Parcela"
     ],
-    "updated_at": "2026-12-20T15:54:13.688346Z"
+    "updated_at": "2026-12-20T19:40:32.832984Z"
   },
   {
     "id": "fc_190443085",
@@ -39,7 +39,7 @@
       "4 dorms",
       "Jardín / Parcela"
     ],
-    "updated_at": "2026-12-20T15:54:12.870741Z"
+    "updated_at": "2026-12-20T19:40:32.104035Z"
   },
   {
     "id": "fc_190995896",
@@ -60,7 +60,7 @@
       "4 dorms",
       "Jardín / Parcela"
     ],
-    "updated_at": "2026-12-20T15:54:12.871082Z"
+    "updated_at": "2026-12-20T19:40:32.104249Z"
   },
   {
     "id": "fc_191632155",
@@ -81,7 +81,7 @@
       "4 dorms",
       "Jardín / Parcela"
     ],
-    "updated_at": "2026-12-20T15:54:13.688479Z"
+    "updated_at": "2026-12-20T19:40:32.833138Z"
   },
   {
     "id": "fc_189564146",
@@ -102,7 +102,7 @@
       "4 dorms",
       "Jardín / Parcela"
     ],
-    "updated_at": "2026-12-20T15:54:12.871032Z"
+    "updated_at": "2026-12-20T19:40:32.104196Z"
   },
   {
     "id": "fc_190858978",
@@ -123,7 +123,7 @@
       "4 dorms",
       "Jardín / Parcela"
     ],
-    "updated_at": "2026-12-20T15:54:13.688410Z"
+    "updated_at": "2026-12-20T19:40:32.833058Z"
   },
   {
     "id": "fc_191504697",
@@ -144,7 +144,7 @@
       "4 dorms",
       "Jardín / Parcela"
     ],
-    "updated_at": "2026-12-20T15:54:13.688289Z"
+    "updated_at": "2026-12-20T19:40:32.832919Z"
   },
   {
     "id": "fc_190759258",
@@ -165,7 +165,7 @@
       "4 dorms",
       "Jardín / Parcela"
     ],
-    "updated_at": "2026-12-20T15:54:12.870781Z"
+    "updated_at": "2026-12-20T19:40:32.103890Z"
   },
   {
     "id": "fc_191477593",
@@ -186,7 +186,7 @@
       "4 dorms",
       "Jardín / Parcela"
     ],
-    "updated_at": "2026-12-20T15:54:13.688425Z"
+    "updated_at": "2026-12-20T19:40:32.833074Z"
   },
   {
     "id": "fc_191368283",
@@ -207,7 +207,7 @@
       "4 dorms",
       "Jardín / Parcela"
     ],
-    "updated_at": "2026-12-20T15:54:09.398732Z"
+    "updated_at": "2026-12-20T19:40:29.748135Z"
   },
   {
     "id": "fc_190416257",
@@ -228,7 +228,7 @@
       "4 dorms",
       "Jardín / Parcela"
     ],
-    "updated_at": "2026-12-20T15:54:13.688546Z"
+    "updated_at": "2026-12-20T19:40:32.833201Z"
   },
   {
     "id": "fc_191171899",
@@ -249,7 +249,7 @@
       "4 dorms",
       "Jardín / Parcela"
     ],
-    "updated_at": "2026-12-20T15:54:12.870830Z"
+    "updated_at": "2026-12-20T19:40:32.103959Z"
   },
   {
     "id": "fc_190920978",
@@ -270,7 +270,7 @@
       "4 dorms",
       "Jardín / Parcela"
     ],
-    "updated_at": "2026-12-20T15:54:12.871098Z"
+    "updated_at": "2026-12-20T19:40:32.104267Z"
   },
   {
     "id": "fc_188387753",
@@ -291,7 +291,7 @@
       "4 dorms",
       "Jardín / Parcela"
     ],
-    "updated_at": "2026-12-20T15:54:12.871117Z"
+    "updated_at": "2026-12-20T19:40:32.104286Z"
   },
   {
     "id": "fc_189115349",
@@ -312,7 +312,7 @@
       "4 dorms",
       "Jardín / Parcela"
     ],
-    "updated_at": "2026-12-20T15:54:13.688566Z"
+    "updated_at": "2026-12-20T19:40:32.833220Z"
   },
   {
     "id": "fc_191623067",
@@ -333,28 +333,7 @@
       "4 dorms",
       "Jardín / Parcela"
     ],
-    "updated_at": "2026-12-20T15:54:13.688266Z"
-  },
-  {
-    "id": "fc_191414103",
-    "title": "INMOBILIARIA HOGARES BOADILLA DEL MONTE vende este magnífico ESTUDIO TOTALMENTE REFORMADO, situado en la ca...",
-    "portal": "Fotocasa",
-    "price": 250000,
-    "price_per_m2": 1136,
-    "size_m2": 220,
-    "bedrooms": 4,
-    "bathrooms": 2,
-    "floor": "Chalet / Unifamiliar",
-    "location": "Calle de Enrique Calabia, Casco Antiguo, Boadilla del Monte",
-    "lat": 40.45,
-    "lng": -3.87,
-    "image": "https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=800&q=80",
-    "url": "https://www.fotocasa.es/es/comprar/vivienda/boadilla-del-monte/aire-acondicionado-amueblado/191414103/d",
-    "features": [
-      "4 dorms",
-      "Jardín / Parcela"
-    ],
-    "updated_at": "2026-12-20T15:54:15.429738Z"
+    "updated_at": "2026-12-20T19:40:32.832879Z"
   },
   {
     "id": "fc_191435691",
@@ -375,28 +354,7 @@
       "4 dorms",
       "Jardín / Parcela"
     ],
-    "updated_at": "2026-12-20T15:54:15.429805Z"
-  },
-  {
-    "id": "fc_191092994",
-    "title": "FINANCIAMOS EL 100% DE SU HIPOTECA\n\nB-HOME presenta en exclusiva esta fantástica vivienda de 2 dormitorios ...",
-    "portal": "Fotocasa",
-    "price": 262900,
-    "price_per_m2": 1195,
-    "size_m2": 220,
-    "bedrooms": 4,
-    "bathrooms": 2,
-    "floor": "Chalet / Unifamiliar",
-    "location": "Avenida de la Constitucion, 58, Centro, Móstoles",
-    "lat": 40.45,
-    "lng": -3.87,
-    "image": "https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=800&q=80",
-    "url": "https://www.fotocasa.es/es/comprar/vivienda/mostoles/aire-acondicionado-calefaccion-terraza-ascensor-amueblado-television-internet/191092994/d",
-    "features": [
-      "4 dorms",
-      "Jardín / Parcela"
-    ],
-    "updated_at": "2026-12-20T15:54:13.688211Z"
+    "updated_at": "2026-12-20T19:40:34.560054Z"
   },
   {
     "id": "fc_190652454",
@@ -417,7 +375,7 @@
       "4 dorms",
       "Jardín / Parcela"
     ],
-    "updated_at": "2026-12-20T15:54:13.688608Z"
+    "updated_at": "2026-12-20T19:40:32.833268Z"
   },
   {
     "id": "fc_189695730",
@@ -438,7 +396,7 @@
       "4 dorms",
       "Jardín / Parcela"
     ],
-    "updated_at": "2026-12-20T15:54:12.870926Z"
+    "updated_at": "2026-12-20T19:40:32.104084Z"
   },
   {
     "id": "fc_189658997",
@@ -459,7 +417,7 @@
       "4 dorms",
       "Jardín / Parcela"
     ],
-    "updated_at": "2026-12-20T15:54:13.688371Z"
+    "updated_at": "2026-12-20T19:40:32.833012Z"
   },
   {
     "id": "fc_191235339",
@@ -480,7 +438,7 @@
       "4 dorms",
       "Jardín / Parcela"
     ],
-    "updated_at": "2026-12-20T15:54:12.871164Z"
+    "updated_at": "2026-12-20T19:40:32.104339Z"
   },
   {
     "id": "fc_190050376",
@@ -501,7 +459,7 @@
       "4 dorms",
       "Jardín / Parcela"
     ],
-    "updated_at": "2026-12-20T15:54:12.870866Z"
+    "updated_at": "2026-12-20T19:40:32.104002Z"
   },
   {
     "id": "fc_190889065",
@@ -522,7 +480,7 @@
       "4 dorms",
       "Jardín / Parcela"
     ],
-    "updated_at": "2026-12-20T15:54:11.516115Z"
+    "updated_at": "2026-12-20T19:40:31.580594Z"
   },
   {
     "id": "fc_191318638",
@@ -543,7 +501,7 @@
       "4 dorms",
       "Jardín / Parcela"
     ],
-    "updated_at": "2026-12-20T15:54:13.688449Z"
+    "updated_at": "2026-12-20T19:40:32.833104Z"
   },
   {
     "id": "fc_190400091",
@@ -564,7 +522,7 @@
       "4 dorms",
       "Jardín / Parcela"
     ],
-    "updated_at": "2026-12-20T15:54:11.516229Z"
+    "updated_at": "2026-12-20T19:40:31.580556Z"
   },
   {
     "id": "fc_190404684",
@@ -585,7 +543,7 @@
       "4 dorms",
       "Jardín / Parcela"
     ],
-    "updated_at": "2026-12-20T15:54:12.871141Z"
+    "updated_at": "2026-12-20T19:40:32.104313Z"
   },
   {
     "id": "fc_189736333",
@@ -606,7 +564,7 @@
       "4 dorms",
       "Jardín / Parcela"
     ],
-    "updated_at": "2026-12-20T15:54:11.516175Z"
+    "updated_at": "2026-12-20T19:40:31.580663Z"
   },
   {
     "id": "fc_190696850",
@@ -627,7 +585,7 @@
       "4 dorms",
       "Jardín / Parcela"
     ],
-    "updated_at": "2026-12-20T15:54:13.688332Z"
+    "updated_at": "2026-12-20T19:40:32.832970Z"
   },
   {
     "id": "fc_191116831",
@@ -648,7 +606,7 @@
       "4 dorms",
       "Jardín / Parcela"
     ],
-    "updated_at": "2026-12-20T15:54:12.871064Z"
+    "updated_at": "2026-12-20T19:40:32.104229Z"
   },
   {
     "id": "fc_190638332",
@@ -669,7 +627,7 @@
       "4 dorms",
       "Jardín / Parcela"
     ],
-    "updated_at": "2026-12-20T15:54:12.870950Z"
+    "updated_at": "2026-12-20T19:40:32.104106Z"
   },
   {
     "id": "fc_190982988",
@@ -691,7 +649,7 @@
       "4 dorms",
       "Jardín / Parcela"
     ],
-    "updated_at": "2026-12-20T15:54:12.871012Z"
+    "updated_at": "2026-12-20T19:40:32.104174Z"
   },
   {
     "id": "fc_191306662",
@@ -712,7 +670,7 @@
       "4 dorms",
       "Jardín / Parcela"
     ],
-    "updated_at": "2026-12-20T15:54:09.398605Z"
+    "updated_at": "2026-12-20T19:40:29.747897Z"
   },
   {
     "id": "fc_191001368",
@@ -733,7 +691,7 @@
       "4 dorms",
       "Jardín / Parcela"
     ],
-    "updated_at": "2026-12-20T15:54:13.688520Z"
+    "updated_at": "2026-12-20T19:40:32.833176Z"
   },
   {
     "id": "fc_191435478",
@@ -754,7 +712,7 @@
       "4 dorms",
       "Jardín / Parcela"
     ],
-    "updated_at": "2026-12-20T15:54:15.429776Z"
+    "updated_at": "2026-12-20T19:40:34.559987Z"
   },
   {
     "id": "fc_190941816",
@@ -775,7 +733,7 @@
       "4 dorms",
       "Jardín / Parcela"
     ],
-    "updated_at": "2026-12-20T15:54:10.623799Z"
+    "updated_at": "2026-12-20T19:40:30.621689Z"
   },
   {
     "id": "fc_191607203",
@@ -796,7 +754,7 @@
       "4 dorms",
       "Jardín / Parcela"
     ],
-    "updated_at": "2026-12-20T15:54:10.623785Z"
+    "updated_at": "2026-12-20T19:40:30.621676Z"
   },
   {
     "id": "fc_191003410",
@@ -817,7 +775,7 @@
       "4 dorms",
       "Jardín / Parcela"
     ],
-    "updated_at": "2026-12-20T15:54:11.516084Z"
+    "updated_at": "2026-12-20T19:40:31.580582Z"
   },
   {
     "id": "fc_191607759",
@@ -838,7 +796,7 @@
       "4 dorms",
       "Jardín / Parcela"
     ],
-    "updated_at": "2026-12-20T15:54:10.623609Z"
+    "updated_at": "2026-12-20T19:40:30.621474Z"
   },
   {
     "id": "fc_191560635",
@@ -859,7 +817,7 @@
       "4 dorms",
       "Jardín / Parcela"
     ],
-    "updated_at": "2026-12-20T15:54:12.871049Z"
+    "updated_at": "2026-12-20T19:40:32.104214Z"
   },
   {
     "id": "fc_191629238",
@@ -880,7 +838,7 @@
       "4 dorms",
       "Jardín / Parcela"
     ],
-    "updated_at": "2026-12-20T15:54:09.398746Z"
+    "updated_at": "2026-12-20T19:40:29.748158Z"
   },
   {
     "id": "fc_190872288",
@@ -902,6 +860,6 @@
       "4 dorms",
       "Jardín / Parcela"
     ],
-    "updated_at": "2026-12-20T15:54:10.623654Z"
+    "updated_at": "2026-12-20T19:40:30.621516Z"
   }
 ]
