@@ -18,7 +18,7 @@
       "4 dorms",
       "Jardín / Parcela"
     ],
-    "updated_at": "2026-12-27T11:29:32.365592Z"
+    "updated_at": "2026-12-27T17:35:30.814730Z"
   },
   {
     "id": "fc_190995896",
@@ -39,7 +39,7 @@
       "4 dorms",
       "Jardín / Parcela"
     ],
-    "updated_at": "2026-12-27T11:29:30.972925Z"
+    "updated_at": "2026-12-27T17:35:30.033470Z"
   },
   {
     "id": "fc_191632155",
@@ -60,7 +60,7 @@
       "4 dorms",
       "Jardín / Parcela"
     ],
-    "updated_at": "2026-12-27T11:29:32.365718Z"
+    "updated_at": "2026-12-27T17:35:30.814843Z"
   },
   {
     "id": "fc_189564146",
@@ -81,7 +81,7 @@
       "4 dorms",
       "Jardín / Parcela"
     ],
-    "updated_at": "2026-12-27T11:29:30.972870Z"
+    "updated_at": "2026-12-27T17:35:30.033836Z"
   },
   {
     "id": "fc_190858978",
@@ -102,7 +102,7 @@
       "4 dorms",
       "Jardín / Parcela"
     ],
-    "updated_at": "2026-12-27T11:29:32.365682Z"
+    "updated_at": "2026-12-27T17:35:30.814811Z"
   },
   {
     "id": "fc_191504697",
@@ -123,7 +123,7 @@
       "4 dorms",
       "Jardín / Parcela"
     ],
-    "updated_at": "2026-12-27T11:29:32.365540Z"
+    "updated_at": "2026-12-27T17:35:30.814688Z"
   },
   {
     "id": "fc_190759258",
@@ -144,7 +144,7 @@
       "4 dorms",
       "Jardín / Parcela"
     ],
-    "updated_at": "2026-12-27T11:29:30.972494Z"
+    "updated_at": "2026-12-27T17:35:30.033513Z"
   },
   {
     "id": "fc_191368283",
@@ -165,7 +165,7 @@
       "4 dorms",
       "Jardín / Parcela"
     ],
-    "updated_at": "2026-12-27T11:29:27.740719Z"
+    "updated_at": "2026-12-27T17:35:27.779910Z"
   },
   {
     "id": "fc_190416257",
@@ -186,7 +186,7 @@
       "4 dorms",
       "Jardín / Parcela"
     ],
-    "updated_at": "2026-12-27T11:29:32.365813Z"
+    "updated_at": "2026-12-27T17:35:30.814935Z"
   },
   {
     "id": "fc_191171899",
@@ -207,7 +207,7 @@
       "4 dorms",
       "Jardín / Parcela"
     ],
-    "updated_at": "2026-12-27T11:29:30.972563Z"
+    "updated_at": "2026-12-27T17:35:30.033559Z"
   },
   {
     "id": "fc_190920978",
@@ -228,7 +228,7 @@
       "4 dorms",
       "Jardín / Parcela"
     ],
-    "updated_at": "2026-12-27T11:29:30.972944Z"
+    "updated_at": "2026-12-27T17:35:30.033881Z"
   },
   {
     "id": "fc_188387753",
@@ -249,7 +249,7 @@
       "4 dorms",
       "Jardín / Parcela"
     ],
-    "updated_at": "2026-12-27T11:29:30.972964Z"
+    "updated_at": "2026-12-27T17:35:30.033901Z"
   },
   {
     "id": "fc_189115349",
@@ -270,7 +270,7 @@
       "4 dorms",
       "Jardín / Parcela"
     ],
-    "updated_at": "2026-12-27T11:29:32.365833Z"
+    "updated_at": "2026-12-27T17:35:30.814954Z"
   },
   {
     "id": "fc_191623067",
@@ -291,7 +291,7 @@
       "4 dorms",
       "Jardín / Parcela"
     ],
-    "updated_at": "2026-12-27T11:29:32.365516Z"
+    "updated_at": "2026-12-27T17:35:30.814664Z"
   },
   {
     "id": "fc_191092994",
@@ -312,7 +312,7 @@
       "4 dorms",
       "Jardín / Parcela"
     ],
-    "updated_at": "2026-12-27T11:29:32.365437Z"
+    "updated_at": "2026-12-27T17:35:30.814583Z"
   },
   {
     "id": "fc_190652454",
@@ -333,7 +333,7 @@
       "4 dorms",
       "Jardín / Parcela"
     ],
-    "updated_at": "2026-12-27T11:29:32.365869Z"
+    "updated_at": "2026-12-27T17:35:30.814985Z"
   },
   {
     "id": "fc_189695730",
@@ -354,7 +354,7 @@
       "4 dorms",
       "Jardín / Parcela"
     ],
-    "updated_at": "2026-12-27T11:29:30.972688Z"
+    "updated_at": "2026-12-27T17:35:30.033674Z"
   },
   {
     "id": "fc_189658997",
@@ -375,28 +375,7 @@
       "4 dorms",
       "Jardín / Parcela"
     ],
-    "updated_at": "2026-12-27T11:29:32.365637Z"
-  },
-  {
-    "id": "fc_191478104",
-    "title": "Inmobiliaria HOGARES Alcorcón ofrece en exclusiva esta magnífica vivienda, ideal para quienes buscan comodi...",
-    "portal": "Fotocasa",
-    "price": 279900,
-    "price_per_m2": 1272,
-    "size_m2": 220,
-    "bedrooms": 4,
-    "bathrooms": 2,
-    "floor": "Chalet / Unifamiliar",
-    "location": "Calle Vicedo, Valderas - Los Castillos, Alcorcón",
-    "lat": 40.45,
-    "lng": -3.87,
-    "image": "https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=800&q=80",
-    "url": "https://www.fotocasa.es/es/comprar/vivienda/alcorcon/calefaccion-terraza-ascensor-amueblado/191478104/d",
-    "features": [
-      "4 dorms",
-      "Jardín / Parcela"
-    ],
-    "updated_at": "2026-12-27T11:29:30.972450Z"
+    "updated_at": "2026-12-27T17:35:30.814771Z"
   },
   {
     "id": "fc_190050376",
@@ -417,7 +396,7 @@
       "4 dorms",
       "Jardín / Parcela"
     ],
-    "updated_at": "2026-12-27T11:29:30.972635Z"
+    "updated_at": "2026-12-27T17:35:30.033628Z"
   },
   {
     "id": "fc_191692875",
@@ -438,7 +417,7 @@
       "4 dorms",
       "Jardín / Parcela"
     ],
-    "updated_at": "2026-12-27T11:29:32.365610Z"
+    "updated_at": "2026-12-27T17:35:30.814746Z"
   },
   {
     "id": "fc_190889065",
@@ -459,7 +438,28 @@
       "4 dorms",
       "Jardín / Parcela"
     ],
-    "updated_at": "2026-12-27T11:29:29.734121Z"
+    "updated_at": "2026-12-27T17:35:29.027690Z"
+  },
+  {
+    "id": "fc_190400091",
+    "title": "Hogares Pozuelo presenta una excelente oportunidad para quienes buscan diseñar una vivienda completamente a...",
+    "portal": "Fotocasa",
+    "price": 319000,
+    "price_per_m2": 1450,
+    "size_m2": 220,
+    "bedrooms": 4,
+    "bathrooms": 2,
+    "floor": "Chalet / Unifamiliar",
+    "location": "Calle de Cirilo Palomo, Pueblo, Pozuelo de Alarcón",
+    "lat": 40.45,
+    "lng": -3.87,
+    "image": "https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=800&q=80",
+    "url": "https://www.fotocasa.es/es/comprar/vivienda/pozuelo-de-alarcon/aire-acondicionado-calefaccion-no-amueblado/190400091/d",
+    "features": [
+      "4 dorms",
+      "Jardín / Parcela"
+    ],
+    "updated_at": "2026-12-27T17:35:29.027645Z"
   },
   {
     "id": "fc_190404684",
@@ -480,7 +480,7 @@
       "4 dorms",
       "Jardín / Parcela"
     ],
-    "updated_at": "2026-12-27T11:29:30.972979Z"
+    "updated_at": "2026-12-27T17:35:30.033915Z"
   },
   {
     "id": "fc_189736333",
@@ -501,7 +501,7 @@
       "4 dorms",
       "Jardín / Parcela"
     ],
-    "updated_at": "2026-12-27T11:29:29.734197Z"
+    "updated_at": "2026-12-27T17:35:29.027766Z"
   },
   {
     "id": "fc_191709536",
@@ -523,7 +523,7 @@
       "4 dorms",
       "Jardín / Parcela"
     ],
-    "updated_at": "2026-12-27T11:29:32.365485Z"
+    "updated_at": "2026-12-27T17:35:30.814635Z"
   },
   {
     "id": "fc_190696850",
@@ -544,7 +544,7 @@
       "4 dorms",
       "Jardín / Parcela"
     ],
-    "updated_at": "2026-12-27T11:29:32.365579Z"
+    "updated_at": "2026-12-27T17:35:30.814714Z"
   },
   {
     "id": "fc_190400079",
@@ -566,7 +566,7 @@
       "4 dorms",
       "Jardín / Parcela"
     ],
-    "updated_at": "2026-12-27T11:29:32.365787Z"
+    "updated_at": "2026-12-27T17:35:30.814913Z"
   },
   {
     "id": "fc_191116831",
@@ -587,7 +587,7 @@
       "4 dorms",
       "Jardín / Parcela"
     ],
-    "updated_at": "2026-12-27T11:29:30.972905Z"
+    "updated_at": "2026-12-27T17:35:30.033865Z"
   },
   {
     "id": "fc_190638332",
@@ -608,7 +608,7 @@
       "4 dorms",
       "Jardín / Parcela"
     ],
-    "updated_at": "2026-12-27T11:29:30.972733Z"
+    "updated_at": "2026-12-27T17:35:30.033719Z"
   },
   {
     "id": "fc_190982988",
@@ -630,7 +630,7 @@
       "4 dorms",
       "Jardín / Parcela"
     ],
-    "updated_at": "2026-12-27T11:29:30.972822Z"
+    "updated_at": "2026-12-27T17:35:30.033797Z"
   },
   {
     "id": "fc_191306662",
@@ -651,7 +651,29 @@
       "4 dorms",
       "Jardín / Parcela"
     ],
-    "updated_at": "2026-12-27T11:29:27.740594Z"
+    "updated_at": "2026-12-27T17:35:27.779793Z"
+  },
+  {
+    "id": "fc_190901288",
+    "title": "TECNOCASA TORRELODONES VENDE EN EXCLUSIVA\nMagnífico piso dúplex de 3 dormitorios y 2 baños completos, situa...",
+    "portal": "Fotocasa",
+    "price": 399000,
+    "price_per_m2": 1814,
+    "size_m2": 220,
+    "bedrooms": 4,
+    "bathrooms": 2,
+    "floor": "Chalet / Unifamiliar",
+    "location": "Los Ángeles - Jarandilla, Torrelodones",
+    "lat": 40.45,
+    "lng": -3.87,
+    "image": "https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=800&q=80",
+    "url": "https://www.fotocasa.es/es/comprar/vivienda/torrelodones/calefaccion-piscina/190901288/d",
+    "features": [
+      "Piscina",
+      "4 dorms",
+      "Jardín / Parcela"
+    ],
+    "updated_at": "2026-12-27T17:35:31.313868Z"
   },
   {
     "id": "fc_191001368",
@@ -672,7 +694,7 @@
       "4 dorms",
       "Jardín / Parcela"
     ],
-    "updated_at": "2026-12-27T11:29:32.365770Z"
+    "updated_at": "2026-12-27T17:35:30.814894Z"
   },
   {
     "id": "fc_191607203",
@@ -693,7 +715,7 @@
       "4 dorms",
       "Jardín / Parcela"
     ],
-    "updated_at": "2026-12-27T11:29:29.006381Z"
+    "updated_at": "2026-12-27T17:35:28.525066Z"
   },
   {
     "id": "fc_191003410",
@@ -714,7 +736,7 @@
       "4 dorms",
       "Jardín / Parcela"
     ],
-    "updated_at": "2026-12-27T11:29:29.734092Z"
+    "updated_at": "2026-12-27T17:35:29.027678Z"
   },
   {
     "id": "fc_191607759",
@@ -735,7 +757,7 @@
       "4 dorms",
       "Jardín / Parcela"
     ],
-    "updated_at": "2026-12-27T11:29:29.006223Z"
+    "updated_at": "2026-12-27T17:35:28.524901Z"
   },
   {
     "id": "fc_191560635",
@@ -756,7 +778,7 @@
       "4 dorms",
       "Jardín / Parcela"
     ],
-    "updated_at": "2026-12-27T11:29:30.972890Z"
+    "updated_at": "2026-12-27T17:35:30.033853Z"
   },
   {
     "id": "fc_191629238",
@@ -777,7 +799,7 @@
       "4 dorms",
       "Jardín / Parcela"
     ],
-    "updated_at": "2026-12-27T11:29:27.740735Z"
+    "updated_at": "2026-12-27T17:35:27.779926Z"
   },
   {
     "id": "fc_191536642",
@@ -798,7 +820,7 @@
       "4 dorms",
       "Jardín / Parcela"
     ],
-    "updated_at": "2026-12-27T11:29:30.972609Z"
+    "updated_at": "2026-12-27T17:35:30.033602Z"
   },
   {
     "id": "fc_191303014",
@@ -820,7 +842,7 @@
       "4 dorms",
       "Jardín / Parcela"
     ],
-    "updated_at": "2026-12-27T11:29:35.249537Z"
+    "updated_at": "2026-12-27T17:35:32.340814Z"
   },
   {
     "id": "fc_190872288",
@@ -842,6 +864,6 @@
       "4 dorms",
       "Jardín / Parcela"
     ],
-    "updated_at": "2026-12-27T11:29:29.006284Z"
+    "updated_at": "2026-12-27T17:35:28.524967Z"
   }
 ]
